@@ -34,6 +34,14 @@ https://github.com/compromise-evident/what-not/blob/main/zero_dependency_SHA3-25
 
 https://github.com/compromise-evident/what-not/blob/main/zero_dependency_SHA3-512.cpp
 
+https://github.com/compromise-evident/what-not/blob/main/see_primes_and_gaps_following_n.cpp
+
+https://github.com/compromise-evident/what-not/blob/main/see_the_prime_following_n.cpp
+
+https://github.com/compromise-evident/what-not/blob/main/see_natural_log_of_n.cpp
+
+https://github.com/compromise-evident/what-not/blob/main/mod_sequence.cpp
+
 <br>
 
 ### Analyze the pseudorandom bytes file
