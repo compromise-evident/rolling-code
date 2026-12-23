@@ -38,6 +38,8 @@ https://github.com/compromise-evident/what-not/blob/main/see_primes_and_gaps_fol
 
 https://github.com/compromise-evident/what-not/blob/main/see_the_prime_following_n.cpp
 
+https://github.com/compromise-evident/what-not/blob/main/see_if_n_is_prime.cpp
+
 https://github.com/compromise-evident/what-not/blob/main/see_natural_log_of_n.cpp
 
 https://github.com/compromise-evident/what-not/blob/main/mod_sequence.cpp
