@@ -6,8 +6,9 @@ unsigned long long generate_bytes = 1000000;
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
 Version 6.0.0
-Secure pseudorandom bytes are written to file, symmetric with whom you shared any
-personal file (used once to make a rolling-seed file you can alter in any way).*/
+Secure pseudorandom bytes are written to file, symmetric
+with whom you privately shared any personal file (used once
+to make a rolling-seed file you can alter in any way).*/
 
 #include <filesystem>
 #include <fstream>
